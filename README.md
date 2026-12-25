@@ -1,6 +1,6 @@
 <h2>Hi, I'm Rai Raksa Muhamad 👋</h2>
 
-**Senior Backend Engineer (Go | AWS | Distributed Systems)** from Bandung, Indonesia • **Open to Relocation to Auckland, New Zealand** (Tier 1 Green List pathway; subject to INZ assessment).
+**Backend Software Engineer (Go | AWS | Distributed Systems)** from Bandung, Indonesia • **Open to Relocation to Auckland, New Zealand** (Tier 1 Green List pathway; subject to INZ assessment).
 
 I bring **9+ years of software engineering experience** and **4+ years specialising in idiomatic Go (Golang)** backend services on **AWS (SNS, SQS, S3)**, **PostgreSQL**, **MySQL**, and **Redis**—with a focus on payment integrations, event-driven transaction processing, and automated financial reconciliation. I prefer clean, lightweight Go architectures over heavy frameworks.
 
@@ -8,7 +8,7 @@ I bring **9+ years of software engineering experience** and **4+ years specialis
 
 ### 🌐 Portfolio & NZ CV
 - 🖥️ **Portfolio:** [rairaksa.github.io](https://rairaksa.github.io)
-- 📄 **NZ-Standard CV (2-Page ATS PDF):** [Rai_Raksa_Muhamad_CV_NZ.pdf](https://rairaksa.github.io/file/Rai_Raksa_Muhamad_CV_NZ.pdf)
+- 📄 **NZ-Standard CV (2-Page ATS PDF):** [Rai_Raksa_Backend_Engineer_CV.pdf](https://rairaksa.github.io/file/Rai_Raksa_Backend_Engineer_CV.pdf)
 - 💼 **LinkedIn:** [linkedin.com/in/rairaksa](https://www.linkedin.com/in/rairaksa/)
 - ✉️ **Email:** [rairaksa7@gmail.com](mailto:rairaksa7@gmail.com)
 
@@ -17,7 +17,7 @@ I bring **9+ years of software engineering experience** and **4+ years specialis
 ### 🛠️ Technical Stack
 
 - **Primary (Production):** `Golang (idiomatic, custom boilerplate)` · `PostgreSQL` · `MySQL` · `Redis` · `AWS (SNS, SQS, S3)` · `RESTful APIs` · `GraphQL` · `Grafana (logging & alerting)` · `Linux CLI` · `Git`
-- **Integrations & Payments:** `Midtrans` · `Bank APIs` · `Automated Settlement Reconciliation` · `Cron-Based Bank Mutation Polling` · `Idempotent Event-Driven Workflows`
+- **Integrations & Payments:** `Midtrans` · `Xendit` · `Bank APIs` · `Biteship` · `Automated Settlement Reconciliation` · `Cron-Based Bank Mutation Polling` · `Idempotent Event-Driven Workflows`
 - **Secondary / Supporting:** `TypeScript` · `ReactJS` · `Next.js` · `PHP (Laravel, CodeIgniter, Yii)` · `TailwindCSS` · `n8n` · `AI-assisted development (Claude Code, Antigravity)`
 
 <p align="left">
@@ -43,6 +43,6 @@ I bring **9+ years of software engineering experience** and **4+ years specialis
 - **NuBi → UFT Integration & Async Invoice Pipeline (Evermos):** Built a `Go` + `PostgreSQL` service ingesting off-app business spreadsheets (up to **70K rows/file**) with schema normalisation, and eliminated **>1-minute HTTP timeouts and OOM service restarts** by redesigning synchronous bulk invoice creation into an asynchronous `AWS SNS/SQS` worker pipeline (`Pending → Creating → Draft`), surfacing crawled bank mutations in UFT to remove manual bank-portal logins.
 - **Payment Service (Evermos):** Integrated Midtrans and a direct bank transfer method over bank APIs (configurable cron polling bank mutations and matching orders by unique code) to reduce gateway fees; published order-paid events reliably via `AWS SNS/SQS` with `Redis`.
 - **Product Discovery Service (Evermos):** Maintained `Go` + `GraphQL` product-search endpoints backed by Elasticsearch and implemented keyword typo/search correction so misspelled searches return relevant catalog results instead of zero-result dead ends.
-- **Halosis (`Dec 2020 – Oct 2022`):** Led the web development team (`Web Development Team Lead` & `Fullstack PHP Developer`) delivering multi-tenant social commerce (`Halosis Central`) and retail CMS (`Halo Retail`) using `Laravel`, `Yii`, `TailwindCSS`, and `MySQL`.
+- **Halosis (`Dec 2020 – Oct 2022`):** Developed and maintained **Halosis Central** (`halosis.co.id`), a multi-tenant e-commerce platform for mid-to-upper-tier businesses with subdomain/custom-domain routing (`brand.halosis.co.id` / `brand.com`), `Xendit` payments, and `Biteship` multi-courier shipping (plus supporting work on **Halo Retail**), and promoted to `Web Development Team Lead` serving as direct engineering liaison with the CEO and CIO (`Laravel`, `Yii`, `TailwindCSS`, `MySQL`).
 - **Maintenance Management System (MMS, 2026):** Industrial maintenance platform for PT Peroksida Indonesia Pratama covering preventive/corrective work orders, BOM/runtime tracking, approvals, SLA analytics, and RBAC (`Laravel`, `ReactJS`, `TypeScript`, `TailwindCSS`, `MySQL`).
 - **Joinan Securities Crowdfunding (2022 – 2023):** Modular backend APIs and back-office microservices for investor onboarding, KYC, issuer campaigns, transactions, and automated reporting (`Laravel`, `MySQL`, `Redis`, `AWS S3`, `REST API`).
