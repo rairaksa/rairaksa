@@ -7,8 +7,8 @@ I bring **9+ years of software engineering experience** and **4+ years specialis
 ---
 
 ### 🌐 Portfolio & NZ CV
-- 🖥️ **Portfolio:** [rairaksa.github.io](https://rairaksa.github.io)
-- 📄 **NZ-Standard CV (2-Page ATS PDF):** [Rai_Raksa_Backend_Engineer_CV.pdf](https://rairaksa.github.io/file/Rai_Raksa_Backend_Engineer_CV.pdf)
+- 🖥️ **Portfolio:** [rairaksa.my.id](https://rairaksa.my.id)
+- 📄 **NZ-Standard CV (2-Page ATS PDF):** [Rai_Raksa_Backend_Engineer_CV.pdf](https://rairaksa.my.id/file/Rai_Raksa_Backend_Engineer_CV.pdf)
 - 💼 **LinkedIn:** [linkedin.com/in/rairaksa](https://www.linkedin.com/in/rairaksa/)
 - ✉️ **Email:** [rairaksa7@gmail.com](mailto:rairaksa7@gmail.com)
 
